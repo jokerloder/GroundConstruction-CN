@@ -50,7 +50,8 @@ def read_strings(data, streams):
 
 
 def main():
-    path = r'D:\Kerbal Space Program\KSP_x64_Data\Managed\Assembly-CSharp.dll'
+    path = os.path.join(os.environ.get('KSP_DIR', r'D:\Kerbal Space Program'),
+                        'KSP_x64_Data', 'Managed', 'Assembly-CSharp.dll')
     data, streams = read_meta(path)
     print(f'流: {list(streams)}')
 

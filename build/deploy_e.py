@@ -17,7 +17,9 @@ import sys
 sys.stdout.reconfigure(encoding='utf-8')
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-E_GD = r'E:\Kerbal Space Program\GameData\GroundConstruction'
+# 可通过环境变量 KSP_DIR 覆盖（指向 KSP 安装目录）
+KSP_DIR = os.environ.get('KSP_DIR', r'E:\Kerbal Space Program')
+E_GD = os.path.join(KSP_DIR, 'GameData', 'GroundConstruction')
 
 FILES = [
     # (源, 目标, 说明)
