@@ -240,7 +240,7 @@ namespace GroundConstruction
                 GCLoc.Loc("#LOC_GC_GroundConstructionScenario_SaveTheGameBeforeDeployingContainersAnd"),
                 GUILayout.ExpandWidth(false));
             GUILayout.FlexibleSpace();
-            if(GUILayout.Button("Close", Styles.close_button, GUILayout.ExpandWidth(false)))
+            if(GUILayout.Button(GCLoc.Loc("#LOC_GC_GroundConstructionScenario_Close"), Styles.close_button, GUILayout.ExpandWidth(false)))
                 show_window = false;
             GUILayout.EndHorizontal();
             GUILayout.EndVertical();
@@ -260,7 +260,7 @@ namespace GroundConstruction
                 WindowPos = GUILayout.Window(GetInstanceID(),
                         WindowPos,
                         main_window,
-                        "Workshops",
+                        GCLoc.Loc("#LOC_GC_GroundConstructionScenario_WorkshopsWindowTitle"),
                         GUILayout.Width(width),
                         GUILayout.Height(height))
                     .clampToScreen();

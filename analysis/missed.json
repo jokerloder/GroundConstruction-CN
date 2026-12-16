@@ -1,0 +1,326 @@
+[
+ {
+  "file": "GCLoc.cs",
+  "line": 29,
+  "text": "需要 金属",
+  "raw": "需要 金属",
+  "ctx": "/// 例：Cat(\"#LOC_GC_X_Need\", resourceName) => \"需要 金属\"",
+  "kind": "unknown",
+  "module": "GCLoc"
+ },
+ {
+  "file": "Containers/AssemblySpace.cs",
+  "line": 135,
+  "text": "Spawning kit: {}\nReqs: {}",
+  "raw": "Spawning kit: {}\\nReqs: {}",
+  "ctx": "//this.Log(\"Spawning kit: {}\\nReqs: {}\", Kit, Kit.RemainingRequirements());//debug",
+  "kind": "log",
+  "module": "AssemblySpace"
+ },
+ {
+  "file": "Containers/AssemblySpace.cs",
+  "line": 311,
+  "text": "Unable to load ShipConstruct {}. ",
+  "raw": "Unable to load ShipConstruct {}. ",
+  "ctx": "Utils.Log(\"Unable to load ShipConstruct {}. \"",
+  "kind": "log",
+  "module": "AssemblySpace"
+ },
+ {
+  "file": "Containers/DeployableKitContainer.cs",
+  "line": 550,
+  "text": "Unable to load ShipConstruct {}. ",
+  "raw": "Unable to load ShipConstruct {}. ",
+  "ctx": "Utils.Log(\"Unable to load ShipConstruct {}. \"",
+  "kind": "log",
+  "module": "DeployableKitContainer"
+ },
+ {
+  "file": "Containers/DeployableModel.cs",
+  "line": 105,
+  "text": "Updating attach node: {}, attached {}: {}",
+  "raw": "Updating attach node: {}, attached {}: {}",
+  "ctx": "//this.Log(\"Updating attach node: {}, attached {}: {}\",",
+  "kind": "log",
+  "module": "DeployableModel"
+ },
+ {
+  "file": "Containers/DeployableModel.cs",
+  "line": 118,
+  "text": "Updating other node {}, delta {}",
+  "raw": "Updating other node {}, delta {}",
+  "ctx": "//other.owner.Log(\"Updating other node {}, delta {}\", other.id, new_pos - cur_pos);//debug",
+  "kind": "log",
+  "module": "DeployableModel"
+ },
+ {
+  "file": "Containers/DeployableModel.cs",
+  "line": 130,
+  "text": "Updating docked part: scale {}, anchor {}, new local {}, dpos {}",
+  "raw": "Updating docked part: scale {}, anchor {}, new local {}, dpos {}",
+  "ctx": "//docked.Log(\"Updating docked part: scale {}, anchor {}, new local {}, dpos {}\",",
+  "kind": "log",
+  "module": "DeployableModel"
+ },
+ {
+  "file": "Containers/DockedKitContainer.cs",
+  "line": 55,
+  "text": "Searching for CWS and AWS in {next_part.GetID()}",
+  "raw": "Searching for CWS and AWS in {next_part.GetID()}",
+  "ctx": "this.Log($\"Searching for CWS and AWS in {next_part.GetID()}\");",
+  "kind": "log",
+  "module": "DockedKitContainer"
+ },
+ {
+  "file": "Containers/DockedKitContainer.cs",
+  "line": 67,
+  "text": "Found so far: CWS: {connected_construction_ws.GetID()}, AWS: {connected_assembly_ws.GetID()}",
+  "raw": "Found so far: CWS: {connected_construction_ws.GetID()}, AWS: {connected_assembly_ws.GetID()}",
+  "ctx": "this.Log($\"Found so far: CWS: {connected_construction_ws.GetID()}, AWS: {connected_assembly_ws.GetID()}\");",
+  "kind": "log",
+  "module": "DockedKitContainer"
+ },
+ {
+  "file": "Containers/DockedKitContainer.cs",
+  "line": 137,
+  "text": "ERROR: unable to find construction AttachNode with id: {}",
+  "raw": "ERROR: unable to find construction AttachNode with id: {}",
+  "ctx": "this.Log(\"ERROR: unable to find construction AttachNode with id: {}\",",
+  "kind": "log",
+  "module": "DockedKitContainer"
+ },
+ {
+  "file": "Containers/DockedKitContainer.cs",
+  "line": 201,
+  "text": "You have chosen to <b>{Colors.Warning.Tag(GCLoc.Loc(",
+  "raw": "You have chosen to <b>{Colors.Warning.Tag(GCLoc.Loc(",
+  "ctx": "$\"You have chosen to <b>{Colors.Warning.Tag(GCLoc.Loc(\"#LOC_GC_DockedKitContainer_DockTheVessel\"))}</b> after constructi",
+  "kind": "ui",
+  "module": "DockedKitContainer"
+ },
+ {
+  "file": "Containers/DockedKitContainer.cs",
+  "line": 201,
+  "text": "))}</b> after construction.",
+  "raw": "))}</b> after construction.",
+  "ctx": "$\"You have chosen to <b>{Colors.Warning.Tag(GCLoc.Loc(\"#LOC_GC_DockedKitContainer_DockTheVessel\"))}</b> after constructi",
+  "kind": "ui",
+  "module": "DockedKitContainer"
+ },
+ {
+  "file": "Containers/DockedKitContainer.cs",
+  "line": 204,
+  "text": "You have chosen to <b>{Colors.Warning.Tag(GCLoc.Loc(",
+  "raw": "You have chosen to <b>{Colors.Warning.Tag(GCLoc.Loc(",
+  "ctx": "$\"You have chosen to <b>{Colors.Warning.Tag(GCLoc.Loc(\"#LOC_GC_DockedKitContainer_LaunchTheVessel_2\"))}</b> after constr",
+  "kind": "ui",
+  "module": "DockedKitContainer"
+ },
+ {
+  "file": "Containers/DockedKitContainer.cs",
+  "line": 204,
+  "text": "))}</b> after construction.",
+  "raw": "))}</b> after construction.",
+  "ctx": "$\"You have chosen to <b>{Colors.Warning.Tag(GCLoc.Loc(\"#LOC_GC_DockedKitContainer_LaunchTheVessel_2\"))}</b> after constr",
+  "kind": "ui",
+  "module": "DockedKitContainer"
+ },
+ {
+  "file": "Containers/DockedKitContainer.cs",
+  "line": 489,
+  "text": "Docking {} to {}",
+  "raw": "Docking {} to {}",
+  "ctx": "this.Log(\"Docking {} to {}\", docking_part.GetID(), recipient_part.GetID());",
+  "kind": "log",
+  "module": "DockedKitContainer"
+ },
+ {
+  "file": "Containers/DockedKitContainer.cs",
+  "line": 547,
+  "text": "Docked {} to {}, new vessel {}",
+  "raw": "Docked {} to {}, new vessel {}",
+  "ctx": "this.Log(\"Docked {} to {}, new vessel {}\",",
+  "kind": "log",
+  "module": "DockedKitContainer"
+ },
+ {
+  "file": "DIYKits/DIYKit.cs",
+  "line": 109,
+  "text": "frac {} +delta {}, dM {}",
+  "raw": "frac {} +delta {}, dM {}",
+  "ctx": "//Utils.Log(\"frac {} +delta {}, dM {}\", frac, (frac + (work / TotalWork)),",
+  "kind": "log",
+  "module": "DIYKit"
+ },
+ {
+  "file": "DIYKits/DIYKit.cs",
+  "line": 146,
+  "text": "<b>{0}</b>",
+  "raw": "<b>{0}</b>",
+  "ctx": "var name = Colors.Good.Tag(\"<b>{0}</b>\", Name);",
+  "kind": "ui",
+  "module": "DIYKit"
+ },
+ {
+  "file": "DIYKits/DIYKit.cs",
+  "line": 158,
+  "text": " <b>{0:P1}</b>",
+  "raw": " <b>{0:P1}</b>",
+  "ctx": "status.AppendFormat(\" <b>{0:P1}</b>\", (total_work - remainder.work) / total_work);",
+  "kind": "ui",
+  "module": "DIYKit"
+ },
+ {
+  "file": "DIYKits/DIYKit.cs",
+  "line": 176,
+  "text": " SKH",
+  "raw": " SKH",
+  "ctx": "\" SKH\");",
+  "kind": "unknown",
+  "module": "DIYKit"
+ },
+ {
+  "file": "WorkModel/CompositeJob.cs",
+  "line": 99,
+  "text": "Doing {} work on {}",
+  "raw": "Doing {} work on {}",
+  "ctx": "//                    Utils.Log(\"Doing {} work on {}\", work, job); //debug",
+  "kind": "log",
+  "module": "CompositeJob"
+ },
+ {
+  "file": "WorkModel/CompositeJob.cs",
+  "line": 103,
+  "text": "Completed {}",
+  "raw": "Completed {}",
+  "ctx": "//                        Utils.Log(\"Completed {}\", job); //debug",
+  "kind": "log",
+  "module": "CompositeJob"
+ },
+ {
+  "file": "WorkModel/CompositeJob.cs",
+  "line": 109,
+  "text": "Skipping {}",
+  "raw": "Skipping {}",
+  "ctx": "//                    Utils.Log(\"Skipping {}\", job); //debug",
+  "kind": "log",
+  "module": "CompositeJob"
+ },
+ {
+  "file": "WorkshopModel/AssemblyWorkshop.cs",
+  "line": 44,
+  "text": "[WARNING] no such part: {}",
+  "raw": "[WARNING] no such part: {}",
+  "ctx": "this.Log(\"[WARNING] no such part: {}\", part_name);",
+  "kind": "log",
+  "module": "AssemblyWorkshop"
+ },
+ {
+  "file": "WorkshopModel/AssemblyWorkshop.cs",
+  "line": 287,
+  "text": "<b>{0}</b>",
+  "raw": "<b>{0}</b>",
+  "ctx": "if(GUILayout.Button(new GUIContent(Colors.Active.Tag(\"<b>{0}</b>\", space.Name),",
+  "kind": "ui",
+  "module": "AssemblyWorkshop"
+ },
+ {
+  "file": "WorkshopModel/ConstructionWorkshop.cs",
+  "line": 32,
+  "text": "res: target_kit: complete {}, check {}",
+  "raw": "res: target_kit: complete {}, check {}",
+  "ctx": "//this.Log(\"res: target_kit: complete {}, check {}\", target.Complete, check_target_kit(target));//debug",
+  "kind": "log",
+  "module": "ConstructionWorkshop"
+ },
+ {
+  "file": "WorkshopModel/ConstructionWorkshop.cs",
+  "line": 68,
+  "text": "crew: target_kit: complete {}, check {}",
+  "raw": "crew: target_kit: complete {}, check {}",
+  "ctx": "//this.Log(\"crew: target_kit: complete {}, check {}\", target.Complete, check_target_kit(target));//debug",
+  "kind": "log",
+  "module": "ConstructionWorkshop"
+ },
+ {
+  "file": "WorkshopModel/VesselKitWorkshop.cs",
+  "line": 75,
+  "text": "do_some_work can do work: {work}/{available_work}, eta {CurrentTask.Kit.CurrentTaskETA}",
+  "raw": "do_some_work can do work: {work}/{available_work}, eta {CurrentTask.Kit.CurrentTaskETA}",
+  "ctx": "//            this.Log($\"do_some_work can do work: {work}/{available_work}, eta {CurrentTask.Kit.CurrentTaskETA}\"); //de",
+  "kind": "log",
+  "module": "VesselKitWorkshop"
+ },
+ {
+  "file": "WorkshopModel/WorkshopBase.cs",
+  "line": 461,
+  "text": "FixedUpdate dT {deltaTime}",
+  "raw": "FixedUpdate dT {deltaTime}",
+  "ctx": "//            this.Log($\"FixedUpdate dT {deltaTime}\");//debug",
+  "kind": "log",
+  "module": "WorkshopBase"
+ },
+ {
+  "file": "WorkshopModel/WorkshopBase.cs",
+  "line": 462,
+  "text": "FixedUpdate CurrentTask 0: {CurrentTask}, check {check_task(CurrentTask)}",
+  "raw": "FixedUpdate CurrentTask 0: {CurrentTask}, check {check_task(CurrentTask)}",
+  "ctx": "//            this.Log($\"FixedUpdate CurrentTask 0: {CurrentTask}, check {check_task(CurrentTask)}\");//debug",
+  "kind": "log",
+  "module": "WorkshopBase"
+ },
+ {
+  "file": "WorkshopModel/WorkshopBase.cs",
+  "line": 466,
+  "text": "FixedUpdate CurrentTask 0: {CurrentTask}, check {check_task(CurrentTask)}",
+  "raw": "FixedUpdate CurrentTask 0: {CurrentTask}, check {check_task(CurrentTask)}",
+  "ctx": "//            this.Log($\"FixedUpdate CurrentTask 0: {CurrentTask}, check {check_task(CurrentTask)}\");//debug",
+  "kind": "log",
+  "module": "WorkshopBase"
+ },
+ {
+  "file": "WorkshopModel/WorkshopBase.cs",
+  "line": 467,
+  "text": "FixedUpdate available work: {available_work}",
+  "raw": "FixedUpdate available work: {available_work}",
+  "ctx": "//            this.Log($\"FixedUpdate available work: {available_work}\");//debug",
+  "kind": "log",
+  "module": "WorkshopBase"
+ },
+ {
+  "file": "WorkshopModel/WorkshopBase.cs",
+  "line": 470,
+  "text": "available work left: {}",
+  "raw": "available work left: {}",
+  "ctx": "//this.Log(\"available work left: {}\", available_work);//debug",
+  "kind": "log",
+  "module": "WorkshopBase"
+ },
+ {
+  "file": "WorkshopModel/WorkshopManager.cs",
+  "line": 96,
+  "text": "update_and_checkin.ProtoWorkshops: {}",
+  "raw": "update_and_checkin.ProtoWorkshops: {}",
+  "ctx": "//                this.Log(\"update_and_checkin.ProtoWorkshops: {}\", ProtoWorkshops);//debug",
+  "kind": "log",
+  "module": "WorkshopManager"
+ },
+ {
+  "file": "WorkshopModel/WorkshopManager.cs",
+  "line": 185,
+  "text": "Checked In:  {}:{}",
+  "raw": "Checked In:  {}:{}",
+  "ctx": "//            this.Log(\"Checked In:  {}:{}\", workshop, workshop.part.flightID);//debug",
+  "kind": "log",
+  "module": "WorkshopManager"
+ },
+ {
+  "file": "WorkshopModel/WorkshopManager.cs",
+  "line": 193,
+  "text": "Checked Out: {}:{}",
+  "raw": "Checked Out: {}:{}",
+  "ctx": "//            this.Log(\"Checked Out: {}:{}\", workshop, workshop.part.flightID);//debug",
+  "kind": "log",
+  "module": "WorkshopManager"
+ }
+]

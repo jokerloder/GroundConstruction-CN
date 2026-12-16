@@ -140,7 +140,7 @@ namespace GroundConstruction
             Events["DeployEvent"].active = !Empty && State == DeploymentState.IDLE;
             Events["LaunchEvent"].active =
                 !Empty && State == DeploymentState.DEPLOYED && kit.Complete;
-            update_unfocusedRange("Deploy", GCLoc.Loc("#LOC_GC_DeployableKitContainer_Launch"));
+            update_unfocusedRange("Deploy", "Launch");
             setup_constraint_fields();
             StartCoroutine(Utils.SlowUpdate(update_part_info, 0.5f));
         }
@@ -443,7 +443,7 @@ namespace GroundConstruction
         }
 
         public bool Empty => !kit;
-        public override string Name => Empty ? "Container" : GCLoc.Loc("#LOC_GC_DeployableKitContainer_Container") + kit.Name;
+        public override string Name => Empty ? GCLoc.Loc("#LOC_GC_DeployableKitContainer_ContainerName") : GCLoc.Loc("#LOC_GC_DeployableKitContainer_Container") + kit.Name;
 
         bool IKitContainer.Valid => isEnabled && ValidKitContainer;
 

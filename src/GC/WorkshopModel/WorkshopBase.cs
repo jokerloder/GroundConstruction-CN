@@ -240,11 +240,11 @@ namespace GroundConstruction
             switch(deployable.State)
             {
                 case DeploymentState.IDLE:
-                    return "Idle";
+                    return GCLoc.Loc("#LOC_GC_WorkshopBase_StateIdle");
                 case DeploymentState.DEPLOYING:
                     return GCLoc.Cat("#LOC_GC_WorkshopBase_Deploying", "\n", deployable.DeploymentInfo);
                 case DeploymentState.DEPLOYED:
-                    return "Deployed";
+                    return GCLoc.Loc("#LOC_GC_WorkshopBase_StateDeployed");
                 default:
                     return "";
             }

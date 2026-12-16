@@ -512,7 +512,7 @@ namespace GroundConstruction
         protected override void buttons_pane()
         {
             GUILayout.BeginHorizontal();
-            if(GUILayout.Button("Recycler", Styles.danger_button, GUILayout.ExpandWidth(false)))
+            if(GUILayout.Button(GCLoc.Loc("#LOC_GC_ConstructionWorkshop_Recycler"), Styles.danger_button, GUILayout.ExpandWidth(false)))
             {
                 if(recycler_window.IsShown)
                     recycler_window.Close();

@@ -232,6 +232,44 @@ def main():
         for x in bad_cat[:20]:
             fails.append(f'      {x}')
 
+    # 10. update_unfocusedRange 的参数必须是事件名原文，不能本地化
+    bad_range = []
+    for dp, dn, fn in os.walk(SRC):
+        if 'obj' in dp or 'Assets' in dp:
+            continue
+        for f in fn:
+            if not f.endswith('.cs'):
+                continue
+            p2 = os.path.join(dp, f)
+            rel = os.path.relpath(p2, SRC).replace('\\', '/')
+            for i, line in enumerate(
+                    io.open(p2, encoding='utf-8-sig', errors='ignore'), 1):
+                if 'update_unfocusedRange' in line and 'GCLoc.' in line:
+                    bad_range.append(f'{rel}:{i} {line.strip()[:80]}')
+    if bad_range:
+        fails.append(f'[10] {len(bad_range)} 处 update_unfocusedRange 参数被本地化（是 Events 索引键）')
+        for x in bad_range:
+            fails.append(f'      {x}')
+
+    # 11. public const string 的值不能是本地化调用
+    bad_const = []
+    for dp, dn, fn in os.walk(SRC):
+        if 'obj' in dp or 'Assets' in dp:
+            continue
+        for f in fn:
+            if not f.endswith('.cs'):
+                continue
+            p2 = os.path.join(dp, f)
+            rel = os.path.relpath(p2, SRC).replace('\\', '/')
+            for i, line in enumerate(
+                    io.open(p2, encoding='utf-8-sig', errors='ignore'), 1):
+                if 'public const string' in line and 'GCLoc.' in line:
+                    bad_const.append(f'{rel}:{i} {line.strip()[:80]}')
+    if bad_const:
+        fails.append(f'[11] {len(bad_const)} 处 const 常量被本地化（编译期常量，且常作 case 标签）')
+        for x in bad_const:
+            fails.append(f'      {x}')
+
     # 输出
     for w in warns:
         print(f'⚠  {w}')
