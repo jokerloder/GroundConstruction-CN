@@ -23,6 +23,7 @@ src/GC/GameData/**/*.glob
 
 # ---- 发布包（可从源码重建）----
 release/
+*.zip
 
 # ---- IDE 本地配置 ----
 *.csproj.user
