@@ -40,3 +40,7 @@ __pycache__/
 Thumbs.db
 desktop.ini
 _trash/
+
+# ---- 汉化工具与分析数据（本库只发布汉化文件，不公开工具）----
+build/*.py
+analysis/
