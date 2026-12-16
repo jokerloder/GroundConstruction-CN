@@ -1,17 +1,19 @@
 # GroundConstruction-CN
 
 > 对外名称：**Global Construction** 简体中文汉化
-> 上游：`allista/GroundConstruction` **v2.7.1**（KSP 1.12.3）
+> 上游：`allista/GroundConstruction` **v2.7.1**（KSP 1.12.x）
 > 上游许可：MIT
-> 状态：源码改造完成，待进游戏实测
+> 当前版本：**v2.7.1-cn.1**
 
 ---
 
 ## 这是什么
 
-把 GroundConstruction 模组按 [`../汉化总结/KSP模组汉化规范.md`](../汉化总结/KSP模组汉化规范.md) 的标准做规范汉化。
+[Global Construction](https://github.com/allista/GroundConstruction) 的简体中文汉化。
 
-**规范形态**：DLL 里只有 `#LOC` 键，中文全在独立词典，改游戏语言即可切回英文。
+这个模组让你用资源**就地建造飞行器**：先用 `SpecializedParts` 做出 DIY 套件，再用 `MaterialKits` 把套件变成完整飞船。既可以在星球表面造船，也可以在轨道上造船——省下从地面发射整艘飞船的 dv。
+
+本仓库提供完整中文界面，覆盖部件名称与描述、右键菜单、车间窗口、提示消息。
 
 ---
 
@@ -19,11 +21,11 @@
 
 ### 安装
 
-把 `release/GameData/GroundConstruction/` 整个复制到游戏的 `GameData/` 下（覆盖原版）。
+把压缩包内的 `GameData/GroundConstruction/` 解压到游戏的 `GameData/` 下（覆盖原版）。
 
 需要先安装依赖：
 
-- `AT_Utils`（v1.10.1）
+- `AT_Utils`（v1.10.1+）
 - `CommunityResourcePack`
 - `ModuleManager`
 
@@ -34,23 +36,20 @@
 
 ---
 
-## 目录结构
+## 仓库结构
 
 ```
 GroundConstruction-CN/
-├── upstream/           上游源码 v2.7.1（只读参考，不入库）
-├── AT_Utils/           AT_Utils v1.10.1 源码（只读参考，不入库）
-├── download/           SpaceDock 官方包（校验用，不入库）
 ├── src/GC/             改造工作区
 │   ├── *.cs            已改造的源码
 │   ├── GCLoc.cs        本地化辅助类（新增）
-│   ├── out/            编译产物
 │   └── GameData/       游戏资源（含 zh-cn.cfg）
 ├── build/              工具脚本
-├── analysis/           摸底与翻译数据
-├── docs/               项目文档
-└── release/            发布包
+├── analysis/           键表与译文
+└── docs/               项目文档
 ```
+
+> 上游源码、官方发布包、编译产物不入库，见 `.gitignore`。
 
 ---
 
@@ -58,12 +57,16 @@ GroundConstruction-CN/
 
 | 文档 | 内容 |
 |---|---|
-| [`docs/项目说明.md`](docs/项目说明.md) | 项目目标、上游验证、摸底结果、键名规范 |
+| [`docs/项目说明.md`](docs/项目说明.md) | 项目目标、上游验证、键名规范 |
 | [`docs/改动清单.md`](docs/改动清单.md) | 逐文件改动明细、词典分布、校验结果 |
+| [`docs/发布说明-v2.7.1-cn.1.md`](docs/发布说明-v2.7.1-cn.1.md) | 首个版本发布说明 |
 
 ---
 
-## 工具脚本
+## 开发者
+
+<details>
+<summary>工具脚本与构建（点击展开）</summary>
 
 ### 核心流程
 
@@ -121,6 +124,8 @@ dotnet build GroundConstruction.build.csproj -c Release
 
 产物：`src/GC/out/GroundConstruction.dll`
 
+</details>
+
 ---
 
 ## 关键数据
@@ -135,32 +140,39 @@ dotnet build GroundConstruction.build.csproj -c Release
 
 ---
 
-## 已知情况
+## 已知问题
 
-### 游戏内当前是上次汉化版
+### `gc_ui.bundle` 加载失败
 
-`GameData/GroundConstruction/Plugins/GroundConstruction.dll` 当前是**上次硬编码汉化的产物**（154112 B，内含 164 条中文），不是官方原版。
+日志里可能出现：
 
-- 官方原版可从 SpaceDock 重新下载（见 `download/`），或参考上次汉化备份（159232 B，与官方包哈希一致）
-- 本次改造版：169984 B，DLL 内 0 条中文
+```
+Failed to read data for the AssetBundle 'gc_ui.bundle'.
+```
 
-测试本汉化前，建议先用官方原版还原，再覆盖本次产物，避免混淆。
+AssetBundle 由旧版 Unity 打包，KSP 1.12 无法读取。只影响 GC 自绘 UI 的贴图，不影响功能与汉化。**上游 v2.7.1 原版即如此**，非汉化引起。
 
-### 上游构建缺陷
+### 与 MKS 的配合
 
-上游 `GroundConstruction.csproj` 引用了从未提交的 `CSharp.warnings.xml`，且 `ProjectReference` 依赖 `AT_Utils` 的 git 子模块（SSH URL，未拉取）。
+装了 MKS / USI 系列后，上游自带补丁 `MKS_GC.cfg` 会让 5 个 MKS 部件同时成为 GC 车间：
 
-本项目已绕过：
+| 部件 | 环境 | 效率 |
+|---|---|---:|
+| `Atlas_Factory_20m` | 地面 + 轨道 | 96 |
+| `Atlas_Factory_10m` | 地面 + 轨道 | 12 |
+| `Tundra_AssemblyPlant` | 地面 + 轨道 | 3 |
+| `Tundra_Workshop250` | 地面 + 轨道 | 2 |
+| `Ranger_Workshop` | 仅地面 | 1 |
 
-- 在 `CSharp.warnings.xml` 补空壳
-- 把 `ProjectReference` 改为直接引用游戏内已安装的 `AT_Utils` DLL
-- 改用 SDK 风格 `build/GroundConstruction.build.csproj`
+但**套件容器仍然只能用 GC 自己的**（`DIYKit`、`OrbitalKitContainer2`）。
 
 ---
 
-## 约定
+## 许可
 
-- 不修改游戏内文件，除非明确要求
-- `upstream/`、`AT_Utils/` 保持只读，改动只在 `src/GC/`
-- 文档用相对路径
-- 不自动 commit / push
+- 汉化部分：跟随上游，MIT
+- 上游源码：[allista/GroundConstruction](https://github.com/allista/GroundConstruction) v2.7.1，MIT
+
+## 反馈
+
+汉化问题请到 [Issues](https://github.com/jokerloder/GroundConstruction-CN/issues) 反馈，请附上 `KSP.log` 与截图。
