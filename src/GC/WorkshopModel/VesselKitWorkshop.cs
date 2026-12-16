@@ -336,7 +336,7 @@ namespace GroundConstruction
         {
             GUILayout.BeginHorizontal();
             GUILayout.FlexibleSpace();
-            if(GUILayout.Button("Close", Styles.close_button, GUILayout.ExpandWidth(false)))
+            if(GUILayout.Button(GCLoc.Loc("#LOC_GC_VesselKitWorkshop_Close"), Styles.close_button, GUILayout.ExpandWidth(false)))
                 show_window = false;
             GUILayout.EndHorizontal();
         }

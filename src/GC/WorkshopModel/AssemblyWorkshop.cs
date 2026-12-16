@@ -308,7 +308,7 @@ namespace GroundConstruction
                     if (space is IAnimatedSpace animated && animated.HasAnimator)
                     {
                         var opened = animated.Opened;
-                        if(Utils.ButtonSwitch(GCLoc.Loc("#LOC_GC_AssemblyWorkshop_Close"), "Open", opened, "",
+                        if(Utils.ButtonSwitch(GCLoc.Loc("#LOC_GC_AssemblyWorkshop_Close"), GCLoc.Loc("#LOC_GC_AssemblyWorkshop_Open"), opened, "",
                                               GUILayout.ExpandWidth(false)))
                         {
                             if(opened) animated.Close();

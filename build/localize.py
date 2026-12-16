@@ -27,7 +27,10 @@ LIT = re.compile(r'@"((?:[^"]|"")*)"|"((?:[^"\\]|\\.)*)"')
 # 不翻译的：路径、标识符、格式串、SaveGame 后缀、层名、资源名
 SKIP_PATTERNS = [
     r'^GroundConstruction/',
-    r'^[A-Za-z_][A-Za-z0-9_.]*$',      # 纯标识符
+    # 纯标识符：必须含下划线/点号，或内部有大写字母（驼峰）。
+    # 单个普通英文单词（Close/Convert/Recycler）是 UI 文本，不能排除。
+    r'^(?=.*[_\.])[A-Za-z_][A-Za-z0-9_.]*$',
+    r'^[A-Z][a-z]+[A-Z][A-Za-z0-9]*$',
     r'^-before_',                       # SaveGame 后缀
     r'^0\.0 ',                          # guiFormat
     r'^local \{\}',
@@ -45,6 +48,7 @@ SKIP_PATTERNS = [
 # 判定为玩家可见的上下文关键词
 UI_CTX = re.compile(
     r'GUILayout\.|GUIContent|\.guiName\s*=|\.text\s*=|ScreenMessages|Utils\.Message'
+    r'|GUILayout\.Button|GUILayout\.Window'
     r'|Utils\.ButtonSwitch|Utils\.LeftRightChooser|tooltip|warning|status\s*='
     r'|Title\s*=|Display\s*=|Name\s*=>|\.Draw\(|AppendLine|AppendFormat'
     r'|PostScreenMessage|\.Tag\('

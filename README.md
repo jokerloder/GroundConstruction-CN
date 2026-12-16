@@ -65,14 +65,27 @@ GroundConstruction-CN/
 
 ## 工具脚本
 
+### 核心流程
+
 | 脚本 | 用途 |
 |---|---|
 | `build/localize.py` | 扫描源码中的字符串字面量，按 UI/日志/待定分类 |
-| `build/apply_loc*.py` | 分轮次把字面量替换为 `#LOC` 键 |
+| `build/apply_loc*.py` | 分轮次把字面量替换为 `#LOC` 键（`apply_loc.py` ~ `apply_loc6.py`） |
 | `build/localize_parts.py` | 把部件 cfg 的 title/description 改为 `#LOC` 键 |
 | `build/gen_dict.py` | 从键表 + 译文生成 `zh-cn.cfg` |
-| `build/verify.py` | **编译前必跑**：7 项校验 |
+| `build/verify.py` | **编译前必跑**：11 项校验 |
 | `build/us_strings.py` | 精确解析 .NET `#US` 堆，检测 DLL 内中文 |
+
+### 分析/部署
+
+| 脚本 | 用途 |
+|---|---|
+| `build/scan_workshops.py` | 扫描全 GameData，列出所有挂了 GC 车间模块的部件 |
+| `build/deploy_e.py` | 部署到测试环境（支持 `KSP_DIR` 环境变量） |
+| `build/probe_api.py` | 探测 KSP/AT_Utils 程序集里的字符串与方法名 |
+| `build/probe_localizer.py` | 解析 `Localizer` 类元数据 |
+| `build/fix_cat_placeholders.py` | 诊断 `GCLoc.Cat` 路径的占位符问题 |
+| `build/apply_cat_fix.py` | 执行前缀/后缀键拆分 |
 
 ### 校验
 
@@ -80,9 +93,24 @@ GroundConstruction-CN/
 python build/verify.py
 ```
 
-检查 7 项：键引用完整性、死键、占位符一致性、富文本配对、部件字段、DLL 中文、特殊占位符。
+11 项检查：
+
+1. 源码引用的键都有词典条目
+2. 无死键
+3. 占位符数量与原英文一致
+4. 富文本标签成对
+5. 部件字段全部本地化
+6. DLL 内不含中文
+7. 无 `<<N>>` 特殊占位符
+8. `guiName` 不与动态值拼接（KSP 会整串当键）
+9. `GCLoc.Cat` 的键值不含 `{N}`（Cat 只拼接不格式化）
+10. `update_unfocusedRange` 参数未被本地化（是 `Events` 索引键）
+11. `public const string` 未被本地化（编译期常量）
 
 退出码：`0` 通过 / `1` 有问题。
+
+> `KSP_DIR` 环境变量：分析/部署类脚本默认指向本机 KSP 安装目录，
+> 换机器时设置 `KSP_DIR` 指向你的 KSP 安装路径即可（Windows 下用 `set KSP_DIR=...`）。
 
 ### 编译
 
@@ -99,11 +127,11 @@ dotnet build GroundConstruction.build.csproj -c Release
 
 | 项 | 数量 |
 |---|---:|
-| `#LOC` 键 | 249 |
-| 改造 `.cs` 文件 | 22 |
-| 改造部件 cfg | 11 |
+| `#LOC` 键 | 265 |
+| 改造 `.cs` 文件 | 23 |
+| 改造部件 cfg | 12 |
 | DLL 内中文 | **0** |
-| 词典内中文条目 | 249 |
+| 词典内中文条目 | 265 |
 
 ---
 
@@ -113,8 +141,8 @@ dotnet build GroundConstruction.build.csproj -c Release
 
 `GameData/GroundConstruction/Plugins/GroundConstruction.dll` 当前是**上次硬编码汉化的产物**（154112 B，内含 164 条中文），不是官方原版。
 
-- 官方原版备份：`D:\YaoYao\GroundConstruction-zh\build\backup_original_plugins_20261214-180604\`（159232 B，与 SpaceDock 官方包哈希一致）
-- 本次改造版：168960 B，DLL 内 0 条中文
+- 官方原版可从 SpaceDock 重新下载（见 `download/`），或参考上次汉化备份（159232 B，与官方包哈希一致）
+- 本次改造版：169984 B，DLL 内 0 条中文
 
 测试本汉化前，建议先用官方原版还原，再覆盖本次产物，避免混淆。
 

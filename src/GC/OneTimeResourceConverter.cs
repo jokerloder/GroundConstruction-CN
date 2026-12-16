@@ -128,7 +128,7 @@ namespace GroundConstruction
             {
                 GUILayout.BeginHorizontal();
                 GUILayout.Label(vsl.vesselName, Styles.white, GUILayout.ExpandWidth(true));
-                if(GUILayout.Button("Convert", Styles.danger_button, GUILayout.ExpandWidth(false)))
+                if(GUILayout.Button(GCLoc.Loc("#LOC_GC_OneTimeResourceConverter_Convert"), Styles.danger_button, GUILayout.ExpandWidth(false)))
                 {
                     if(to_convert == null)
                     {
@@ -150,7 +150,7 @@ namespace GroundConstruction
                 GUILayout.EndHorizontal();
             }
             GUILayout.EndScrollView();
-            if(GUILayout.Button("Close", Styles.close_button, GUILayout.ExpandWidth(true)))
+            if(GUILayout.Button(GCLoc.Loc("#LOC_GC_OneTimeResourceConverter_Close"), Styles.close_button, GUILayout.ExpandWidth(true)))
                 show_window = false;
             GUILayout.EndVertical();
             GUIWindowBase.TooltipsAndDragWindow();

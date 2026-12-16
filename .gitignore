@@ -24,7 +24,14 @@ src/GC/GameData/**/*.glob
 # ---- 发布包（可从源码重建）----
 release/
 
+# ---- IDE 本地配置 ----
+*.csproj.user
+*.suo
+.vs/
+
 # ---- 临时 ----
+__pycache__/
+*.pyc
 *.bak
 *.bak_*
 *.log

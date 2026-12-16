@@ -66,7 +66,8 @@ def us_strings(path):
 
 def main():
     # 1) Localizer 相关字符串
-    p = r'D:\Kerbal Space Program\KSP_x64_Data\Managed\Assembly-CSharp.dll'
+    p = os.path.join(os.environ.get('KSP_DIR', r'D:\Kerbal Space Program'),
+                     'KSP_x64_Data', 'Managed', 'Assembly-CSharp.dll')
     ss = us_strings(p)
     print(f'=== Assembly-CSharp #US 字符串: {len(ss)} ===')
 
@@ -83,7 +84,8 @@ def main():
         print(f'  {s[:100]!r}')
 
     # 2) AT_Utils 的 Utils.Message
-    p2 = r'D:\Kerbal Space Program\GameData\000_AT_Utils\Plugins\000_AT_Utils.dll'
+    p2 = os.path.join(os.environ.get('KSP_DIR', r'D:\Kerbal Space Program'),
+                      'GameData', '000_AT_Utils', 'Plugins', '000_AT_Utils.dll')
     try:
         ss2 = us_strings(p2)
         print(f'\n=== AT_Utils #US 字符串: {len(ss2)} ===')
