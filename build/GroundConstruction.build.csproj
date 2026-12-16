@@ -1,0 +1,101 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <AssemblyName>GroundConstruction</AssemblyName>
+    <RootNamespace>GroundConstruction</RootNamespace>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <FrameworkPathOverride>C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.8</FrameworkPathOverride>
+    <OutputPath>out\</OutputPath>
+    <LangVersion>latest</LangVersion>
+    <DebugType>none</DebugType>
+    <NoWarn>CS0618;CS0612;CS0649;CS0169;CS0414;CS0108;CS1591</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\Properties\AssemblyInfo.cs" />
+    <Compile Include="..\Globals.cs" />
+    <Compile Include="..\GroundConstructionScenario.cs" />
+    <Compile Include="..\GCAppToolbar.cs" />
+    <Compile Include="..\GCFilterManager.cs" />
+    <Compile Include="..\UI\RecyclerWindow.cs" />
+    <Compile Include="..\VesselInfo.cs" />
+    <Compile Include="..\DIYKits\DIYKit.cs" />
+    <Compile Include="..\DIYKits\PartKit.cs" />
+    <Compile Include="..\DIYKits\VesselKit.cs" />
+    <Compile Include="..\WorkshopModel\WorkshopBase.cs" />
+    <Compile Include="..\WorkshopModel\WorkshopManager.cs" />
+    <Compile Include="..\WorkshopModel\ProtoWorkshop.cs" />
+    <Compile Include="..\WorkshopModel\IKitContainer.cs" />
+    <Compile Include="..\WorkshopModel\VesselKitWorkshop.cs" />
+    <Compile Include="..\WorkshopModel\VesselKitInfo.cs" />
+    <Compile Include="..\WorkshopModel\AssemblyWorkshop.cs" />
+    <Compile Include="..\WorkshopModel\ConstructionWorkshop.cs" />
+    <Compile Include="..\WorkModel\Job.cs" />
+    <Compile Include="..\WorkModel\JobParameter.cs" />
+    <Compile Include="..\WorkModel\JobStage.cs" />
+    <Compile Include="..\WorkModel\CompositeJob.cs" />
+    <Compile Include="..\WorkModel\JobBase.cs" />
+    <Compile Include="..\WorkModel\WorkBase.cs" />
+    <Compile Include="..\Containers\DeployableModel.cs" />
+    <Compile Include="..\Containers\DeployableKitContainer.cs" />
+    <Compile Include="..\Containers\DeployableKitContainerConstrains.cs" />
+    <Compile Include="..\Containers\ModuleConstructionKit.cs" />
+    <Compile Include="..\Containers\DockedKitContainer.cs" />
+    <Compile Include="..\Containers\AssemblySpace.cs" />
+    <Compile Include="..\Workshops\GroundWorkshop.cs" />
+    <Compile Include="..\Workshops\SinglePartAssemblyWorkshop.cs" />
+    <Compile Include="..\Workshops\SingleVesselAssemblyWorkshop.cs" />
+    <Compile Include="..\Workshops\SingleVesselConstructionWorkshop.cs" />
+    <Compile Include="..\Workshops\GroundAssemblyWorkshop.cs" />
+    <Compile Include="..\GCEditorGUI.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>D:\Kerbal Space Program\KSP_x64_Data\Managed\Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Assembly-CSharp-firstpass">
+      <HintPath>D:\Kerbal Space Program\KSP_x64_Data\Managed\Assembly-CSharp-firstpass.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>D:\Kerbal Space Program\KSP_x64_Data\Managed\UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>D:\Kerbal Space Program\KSP_x64_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>D:\Kerbal Space Program\KSP_x64_Data\Managed\UnityEngine.IMGUIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>D:\Kerbal Space Program\KSP_x64_Data\Managed\UnityEngine.PhysicsModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>D:\Kerbal Space Program\KSP_x64_Data\Managed\UnityEngine.UI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>D:\Kerbal Space Program\KSP_x64_Data\Managed\UnityEngine.UIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="AT_Utils">
+      <HintPath>D:\Kerbal Space Program\GameData\000_AT_Utils\Plugins\000_AT_Utils.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="AT_Utils.UI">
+      <HintPath>D:\Kerbal Space Program\GameData\000_AT_Utils\Plugins\0_00_AT_Utils_UI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="GC.UI">
+      <HintPath>out\GC.UI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

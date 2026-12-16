@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 上游 GroundConstruction.csproj 引用此文件但从未提交（作者本地文件）。
+     此处补一个空壳，使官方源码可编译。若上游日后提供原版，应替换。 -->
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,34 @@
+# ---- 上游源码（只读参考，不入库）----
+upstream/
+AT_Utils/
+download/
+
+# ---- Unity 源文件（147M，不参与 C# 编译）----
+src/GC/Assets/
+
+# ---- 编译产物 ----
+**/bin/
+**/obj/
+src/GC/out/
+*.pdb
+*.mdb
+
+# ---- 二进制资源（上游自带，从 SpaceDock 包获取）----
+# GameData 里只入库 .cfg（源码/配置/词典），二进制一律排除
+src/GC/GameData/**/*.png
+src/GC/GameData/**/*.mu
+src/GC/GameData/**/*.bundle
+src/GC/GameData/**/*.dll
+src/GC/GameData/**/*.glob
+
+# ---- 发布包（可从源码重建）----
+release/
+
+# ---- 临时 ----
+*.bak
+*.bak_*
+*.log
+*.tmp
+Thumbs.db
+desktop.ini
+_trash/

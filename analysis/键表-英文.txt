@@ -1,0 +1,432 @@
+  1. #LOC_GC_AssemblySpace_AssemblySpace
+     Assembly Space
+  2. #LOC_GC_AssemblySpace_CannotLaunchFromAPackedConstructionKit
+     Cannot launch from a packed construction kit.
+  3. #LOC_GC_AssemblySpace_ConstructionIsNotCompleteYet
+     Construction is not complete yet.
+  4. #LOC_GC_AssemblySpace_ContainerIsTooBigForThisAssemblySpace
+     Container is too big for this assembly space
+  5. #LOC_GC_AssemblySpace_InProgress
+     In progress...
+  6. #LOC_GC_AssemblySpace_KitConstructionIsAlreadyStarted
+     Kit construction is already started
+  7. #LOC_GC_AssemblySpace_NeedToCloseAssemblySpaceFirst
+     Need to close assembly space first
+  8. #LOC_GC_AssemblySpace_NotEnoughEnergyToMakeTheContainer
+     Not enough energy to make the container
+  9. #LOC_GC_AssemblySpace_NotEnoughResource
+     Not enough {0} to make the container
+ 10. #LOC_GC_AssemblySpace_NothingToLaunchContainerIsEmpty
+     Nothing to launch: container is empty.
+ 11. #LOC_GC_AssemblySpace_OrSomeModulesFailedToInitialize
+     or some modules failed to initialize.
+ 12. #LOC_GC_AssemblySpace_SomethingWentWrongConstructedShipCannotBe
+     Something went wrong. Constructed ship cannot be launched.
+ 13. #LOC_GC_AssemblySpace_SomethingWentWrongNotAllPartsWereProperly
+     Something went wrong. Not all parts were properly constructed.
+ 14. #LOC_GC_AssemblySpace_TheKitIsNotYetAssembled
+     The kit is not yet assembled
+ 15. #LOC_GC_AssemblySpace_ThisUsuallyMeansThatSomePartsAreMissing
+     This usually means that some parts are missing 
+ 16. #LOC_GC_AssemblyWorkshop_Add
+     Add
+ 17. #LOC_GC_AssemblyWorkshop_AddASinglePartToConstructionQueue
+     Add a single part to construction queue
+ 18. #LOC_GC_AssemblyWorkshop_AddASubassemblyToConstructionQueue
+     Add a subassembly to construction queue
+ 19. #LOC_GC_AssemblyWorkshop_AddAVesselFromVABSPHToConstructionQueue
+     Add a vessel from VAB/SPH to construction queue
+ 20. #LOC_GC_AssemblyWorkshop_AddPart
+     Add Part
+ 21. #LOC_GC_AssemblyWorkshop_AddSubassembly
+     Add Subassembly
+ 22. #LOC_GC_AssemblyWorkshop_AddThisKitToConstructionQueue
+     Add this kit to construction queue
+ 23. #LOC_GC_AssemblyWorkshop_AddVessel
+     Add Vessel
+ 24. #LOC_GC_AssemblyWorkshop_AvailableAssemblySpaces
+     Available assembly spaces:
+ 25. #LOC_GC_AssemblyWorkshop_AvailableDIYKits
+     Available DIY kits:
+ 26. #LOC_GC_AssemblyWorkshop_BuiltDIYKits
+     Built DIY kits:
+ 27. #LOC_GC_AssemblyWorkshop_Close
+     Close
+ 28. #LOC_GC_AssemblyWorkshop_CreateANewEmptyContainerOfTheSelectedType
+     Create a new empty container of the selected type
+ 29. #LOC_GC_AssemblyWorkshop_CreateEmptyContainer
+     Create Empty Container
+ 30. #LOC_GC_AssemblyWorkshop_DiscardThisKit
+     Discard this kit
+ 31. #LOC_GC_AssemblyWorkshop_Finalize
+     Finalize
+ 32. #LOC_GC_AssemblyWorkshop_FinalizeAssemblyAndSealTheContainer
+     Finalize assembly and seal the container
+ 33. #LOC_GC_AssemblyWorkshop_InPlaceConstruction
+     In-place Construction
+ 34. #LOC_GC_AssemblyWorkshop_InPlaceConstructionTip
+     It is possible to construct this kit directly in the assembly space
+ 35. #LOC_GC_AssemblyWorkshop_NoSuitableAssemblySpaceWasFound
+     No suitable assembly space was found.
+ 36. #LOC_GC_AssemblyWorkshop_Occupied
+     Occupied
+ 37. #LOC_GC_AssemblyWorkshop_PressToSelectToAssignAssemblyTaskToThis
+     Press to select to assign assembly task to this space. Press again to deselect.
+ 38. #LOC_GC_AssemblyWorkshop_SelectContainerTypeToUse
+     Select container type to use
+ 39. #LOC_GC_AssemblyWorkshop_SelectedAssemblySpaceIsOccupied
+     Selected assembly space is occupied
+ 40. #LOC_GC_AssemblyWorkshop_SelectedAssemblySpaceIsTooSmall
+     Selected assembly space is too small
+ 41. #LOC_GC_AssemblyWorkshop_SelectedContainerIsNotSuitableFor
+     Selected container is not suitable for construction of this kit
+ 42. #LOC_GC_AssemblyWorkshop_TheAssemblySpaceIsOccupiedByAKitBeing
+     The assembly space is occupied by a kit being assembled or just by something located inside.
+ 43. #LOC_GC_AssemblyWorkshop_X
+     <b>X</b>
+ 44. #LOC_GC_ConstructionWorkshop_Crew
+     Crew
+ 45. #LOC_GC_ConstructionWorkshop_DeployThisKitAndFixItToTheGround
+     Deploy this kit and fix it to the ground
+ 46. #LOC_GC_ConstructionWorkshop_LaunchAssembledVessel
+     Launch assembled vessel
+ 47. #LOC_GC_ConstructionWorkshop_NoSpaceLeft
+     No space left for '{0}'.
+ 48. #LOC_GC_ConstructionWorkshop_Resources
+     Resources
+ 49. #LOC_GC_ConstructionWorkshop_SelectCrewForTheAssembledVessel
+     Select crew for the assembled vessel
+ 50. #LOC_GC_ConstructionWorkshop_SkippedCrewInside
+     Skipped '{0}' because the crew was inside
+ 51. #LOC_GC_ConstructionWorkshop_TransferResources
+     Transfer resources to {0}
+ 52. #LOC_GC_ConstructionWorkshop_TransferResourcesBetweenTheWorkshopAndThe
+     Transfer resources between the workshop and the assembled vessel
+ 53. #LOC_GC_DIYKit_Assembly
+      Assembly:
+ 54. #LOC_GC_DIYKit_Construction
+      Construction:
+ 55. #LOC_GC_DIYKit_Needs
+     Needs: 
+ 56. #LOC_GC_DIYKit_Of
+      of 
+ 57. #LOC_GC_DIYKit_Requirements
+     Requirements: work {0}, energy {1}, amount {2}, mass {3}, resource {4}
+ 58. #LOC_GC_DeployableKitContainerConstrains_Bulkhead
+     Bulkhead:
+ 59. #LOC_GC_DeployableKitContainerConstrains_Constrain
+     Constrain:
+ 60. #LOC_GC_DeployableKitContainerConstrains_Height
+     Height:
+ 61. #LOC_GC_DeployableKitContainerConstrains_Length
+     Length:
+ 62. #LOC_GC_DeployableKitContainerConstrains_Width
+     Width:
+ 63. #LOC_GC_DeployableKitContainer_CannotDeployAPackedConstructionKit
+     Cannot deploy a packed construction kit.
+ 64. #LOC_GC_DeployableKitContainer_CannotDeployNothingIsStoredInsideThe
+     Cannot deploy: nothing is stored inside the container.
+ 65. #LOC_GC_DeployableKitContainer_CannotLaunchFromAPackedConstructionKit
+     Cannot launch from a packed construction kit.
+ 66. #LOC_GC_DeployableKitContainer_ConstructionIsNotCompleteYet
+     Construction is not complete yet.
+ 67. #LOC_GC_DeployableKitContainer_Container
+     Container: 
+ 68. #LOC_GC_DeployableKitContainer_Deploy
+     Deploy
+ 69. #LOC_GC_DeployableKitContainer_Kit
+     Kit
+ 70. #LOC_GC_DeployableKitContainer_KitCost
+     Kit Cost
+ 71. #LOC_GC_DeployableKitContainer_KitMass
+     Kit Mass
+ 72. #LOC_GC_DeployableKitContainer_Launch
+     Launch
+ 73. #LOC_GC_DeployableKitContainer_LaunchOrientation
+     Launch orientation:
+ 74. #LOC_GC_DeployableKitContainer_LaunchingPleaseWait
+     <b><color=#FFD100><size=30>Launching. Please, wait...</size></color></b>
+ 75. #LOC_GC_DeployableKitContainer_NothingToLaunchContainerIsEmpty
+     Nothing to launch: container is empty.
+ 76. #LOC_GC_DeployableKitContainer_RenameKit
+     Rename Kit
+ 77. #LOC_GC_DeployableKitContainer_Requires
+      requires
+ 78. #LOC_GC_DeployableKitContainer_ResourcesRequired
+     Resources required
+ 79. #LOC_GC_DeployableKitContainer_RotateLaunchDirection
+     Rotate launch direction
+ 80. #LOC_GC_DeployableKitContainer_SelectPart
+     Select Part
+ 81. #LOC_GC_DeployableKitContainer_SelectSubassembly
+     Select Subassembly
+ 82. #LOC_GC_DeployableKitContainer_SelectVessel
+     Select Vessel
+ 83. #LOC_GC_DeployableKitContainer_Show
+     Show
+ 84. #LOC_GC_DeployableKitContainer_ShowRequiredResources
+     Show Required Resources
+ 85. #LOC_GC_DeployableKitContainer_SomethingWentWrongConstructedShipCannotBe
+     Something went wrong. Constructed ship cannot be launched.
+ 86. #LOC_GC_DeployableKitContainer_SomethingWentWrongNotAllPartsWereProperly
+     Something went wrong. Not all parts were properly constructed.
+ 87. #LOC_GC_DeployableKitContainer_TheKitIsNotAssembledYet
+     The kit is not assembled yet
+ 88. #LOC_GC_DeployableKitContainer_ThisKitCannotBeConstructedInsideThis
+     This kit cannot be constructed inside this container
+ 89. #LOC_GC_DeployableKitContainer_WorkRequired
+     Work required
+ 90. #LOC_GC_DeployableModel_AreYouSure
+     Are you sure?
+ 91. #LOC_GC_DeployableModel_Deployment
+     Deployment
+ 92. #LOC_GC_DeployableModel_DeploymentCannotBeUndone
+     Deployment cannot be undone.
+ 93. #LOC_GC_DeployableModel_IfDeployedMayProceed
+      if deployed. You may proceed with the deployment if you are sure the constructed vessel will not collide with anything when launched.
+ 94. #LOC_GC_DeployableModel_ShowDeploymentHint
+     Show Deployment Hint
+ 95. #LOC_GC_DeployableModel_StartTheDeployment
+     Start the deployment?
+ 96. #LOC_GC_DeployableModel_WillIntersectOtherPartsOfTheVessel
+      <b>will intersect other parts of the vessel</b>
+ 97. #LOC_GC_DockedKitContainer_AfterConstruction
+     After construction
+ 98. #LOC_GC_DockedKitContainer_AfterConstruction_2
+     After construction:
+ 99. #LOC_GC_DockedKitContainer_AreYouSure
+     Are you sure?
+100. #LOC_GC_DockedKitContainer_CannotAttach
+     Cannot attach the construction to {0}
+101. #LOC_GC_DockedKitContainer_CannotDeployTheKitWhileTheVesselIsRotating
+     Cannot deploy the kit while the vessel is rotating.
+102. #LOC_GC_DockedKitContainer_DeploymentCannotBeUndone
+     Deployment cannot be undone.
+103. #LOC_GC_DockedKitContainer_Dock
+     Dock
+104. #LOC_GC_DockedKitContainer_DockTheConstructedVesselToTheMainVessel
+     Dock the constructed vessel to the main vessel after launch.
+105. #LOC_GC_DockedKitContainer_DockTheVessel
+     dock the vessel
+106. #LOC_GC_DockedKitContainer_DockVia
+     Dock via 
+107. #LOC_GC_DockedKitContainer_DockVia_2
+     Dock via:
+108. #LOC_GC_DockedKitContainer_KitDockable
+     Kit Dockable
+109. #LOC_GC_DockedKitContainer_LaunchAfterConstruction
+     Launch after construction
+110. #LOC_GC_DockedKitContainer_LaunchTheVessel
+     Launch the vessel.
+111. #LOC_GC_DockedKitContainer_LaunchTheVessel_2
+     launch the vessel
+112. #LOC_GC_DockedKitContainer_NoSuitableNode
+     No suitable attachment node found in "{0}" to dock it to the {1}
+113. #LOC_GC_DockedKitContainer_Wield
+     Wield
+114. #LOC_GC_DockedKitContainer_WieldDockingPort
+     Wield Docking Port
+115. #LOC_GC_DockedKitContainer_WieldTheConstructWithTheConstruction
+     Wield the construct with the construction docking port (if any).
+116. #LOC_GC_DockedKitContainer_YouCannotChangeItAfterDeployment
+     You cannot change it after deployment.
+117. #LOC_GC_GCAppToolbar_GlobalConstruction
+     Global Construction
+118. #LOC_GC_GCEditorGUI_AssemblyRequirements
+     Assembly requirements
+119. #LOC_GC_GCEditorGUI_AttachNodesForDockedConstruction
+     Attach nodes for docked construction
+120. #LOC_GC_GCEditorGUI_ConstructionRequirements
+     Construction requirements
+121. #LOC_GC_GCEditorGUI_GlobalConstructionInfo
+     Global Construction Info
+122. #LOC_GC_GCEditorGUI_HighightAllNodes
+     Highight all nodes
+123. #LOC_GC_GroundAssemblyWorkshop_EfficiencyDueToDistance
+     Efficiency due to distance: {0:P1}
+124. #LOC_GC_GroundAssemblyWorkshop_EngineersCannotWorkWhileTheWorkshopIs
+     Engineers cannot work while the workshop is moving.
+125. #LOC_GC_GroundAssemblyWorkshop_SwitchingToTheNextKitInLine
+     Switching to the next kit in line.
+126. #LOC_GC_GroundAssemblyWorkshop_TooFarAway
+     {0} is too far away.
+127. #LOC_GC_GroundConstructionScenario_AutoSave
+     Auto Save
+128. #LOC_GC_GroundConstructionScenario_DrawVisualCuesToHelpPositionADIYKit
+     Draw visual cues to help position a DIY Kit
+129. #LOC_GC_GroundConstructionScenario_NoOperationalWorkshops
+     No Operational Workshops
+130. #LOC_GC_GroundConstructionScenario_SaveTheGameBeforeDeployingContainersAnd
+     Save the game before deploying containers and spawning new vessels
+131. #LOC_GC_GroundConstructionScenario_ShowDeployHints
+     Show Deploy Hints
+132. #LOC_GC_GroundConstructionScenario_ShowWorkshopsOn
+     Show workshops on 
+133. #LOC_GC_GroundConstructionScenario_SwitchToThisWorkshop
+     Switch to this workshop
+134. #LOC_GC_GroundConstructionScenario_ThisIsTheActiveVessel
+     This is the active vessel
+135. #LOC_GC_GroundWorkshop_Efficiency
+     Efficiency: {0}
+136. #LOC_GC_GroundWorkshop_EfficiencyDueToDistance
+     Efficiency (due to distance): {0:P1}
+137. #LOC_GC_GroundWorkshop_EngineersCannotWorkWhileTheWorkshopIs
+     Engineers cannot work while the workshop is moving.
+138. #LOC_GC_GroundWorkshop_InfoPane
+     <color=silver>Efficiency:</color> <b>{0:P1}</b> <color=silver>Workforce:</color> <b>{1:F1}</b>/{2:F1} SK
+139. #LOC_GC_GroundWorkshop_MaxWorkforce
+     Max Workforce: {0} SK
+140. #LOC_GC_GroundWorkshop_SwitchingToTheNextKitInLine
+     Switching to the next kit in line.
+141. #LOC_GC_GroundWorkshop_TooFarAway
+     {0} is too far away.
+142. #LOC_GC_GroundWorkshop_TooFarAwayNeedsCloser
+     {0} is too far away. Needs to be closer that {1}m
+143. #LOC_GC_GroundWorkshop_WorkshopEfficiency
+     Workshop Efficiency
+144. #LOC_GC_ModuleConstructionKit_CannotDeployConstructionKitUnlessLanded
+     Cannot deploy construction kit unless landed.
+145. #LOC_GC_ModuleConstructionKit_CannotDeployConstructionKitWhileMoving
+     Cannot deploy construction kit while moving.
+146. #LOC_GC_ModuleConstructionKit_CannotDeployConstructionKitWhileRotating
+     Cannot deploy construction kit while rotating.
+147. #LOC_GC_ModuleConstructionKit_CannotLaunchConstructedShipUnlessLanded
+     Cannot launch constructed ship unless landed.
+148. #LOC_GC_ModuleConstructionKit_CannotLaunchConstructedShipWhileMooving
+     Cannot launch constructed ship while mooving.
+149. #LOC_GC_ModuleConstructionKit_CannotLaunchConstructedShipWhileRotating
+     Cannot launch constructed ship while rotating.
+150. #LOC_GC_ModuleConstructionKit_DeployedAndFixed
+     {0} is deployed and fixed to the ground.
+151. #LOC_GC_ModuleConstructionKit_DeployingKitIn
+     Deploying {0} Kit in
+152. #LOC_GC_ModuleConstructionKit_FixingKitIn
+     Fixing {0} Kit in
+153. #LOC_GC_ModuleConstructionKit_KitIsMoving
+     {0} Kit is moving...
+154. #LOC_GC_ModuleConstructionKit_NoGroundContact
+     {0} Kit: no ground contact!
+155. #LOC_GC_ModuleConstructionKit_WaitMessage
+     {0} {1:F1}s
+156. #LOC_GC_OneTimeResourceConverter_AreYouSureYouWishToContinue
+     Are you sure you wish to continue?
+157. #LOC_GC_OneTimeResourceConverter_CannotBeUndone
+     <color=red><b>This cannot be undone!</b></color>
+158. #LOC_GC_OneTimeResourceConverter_ConvertIntro
+     This will convert '{0}' resource into '{1}' by mass in every part that contains it.
+159. #LOC_GC_OneTimeResourceConverter_ConvertOldGCResourcesInNearbyVessels
+     Convert old GC resources in nearby vessels
+160. #LOC_GC_OneTimeResourceConverter_ErrSwitchBack
+     ERROR: Unable to switch the SwitchableTank in the '{0}' back to its original resource.
+161. #LOC_GC_OneTimeResourceConverter_OldGCResources
+     Old GC Resources
+162. #LOC_GC_OneTimeResourceConverter_SaveFirst
+     It is best that you <b>save the game</b> before doing this.
+163. #LOC_GC_OneTimeResourceConverter_WarnSwitchToNew
+     WARNING: Unable to switch the SwitchableTank in the '{0}' to the new resource.
+164. #LOC_GC_ProtoGroundWorkshop_Complete
+     : Complete
+165. #LOC_GC_ProtoGroundWorkshop_EngineersShouldAssemble
+     Engineers at '{0}' should have assembled the '{1}' by now.
+166. #LOC_GC_ProtoGroundWorkshop_Idle
+     : Idle
+167. #LOC_GC_ProtoGroundWorkshop_PressToOpenWindow
+     Press to open Construction Window
+168. #LOC_GC_ProtoGroundWorkshop_Stalled
+     Stalled...
+169. #LOC_GC_ProtoGroundWorkshop_TimeLeft
+     Time left: 
+170. #LOC_GC_ProtoGroundWorkshop_ToStringAssembled
+     "{0}:{1}" assembled "{2}".
+171. #LOC_GC_ProtoGroundWorkshop_ToStringBuilding
+     "{0}:{1}" is building "{2}". {3}
+172. #LOC_GC_ProtoGroundWorkshop_ToStringIdle
+     "{0}:{1}" is idle.
+173. #LOC_GC_ProtoGroundWorkshop_WarpToTheEndOfConstruction
+     Warp to the end of construction.
+174. #LOC_GC_ProtoWorkshop_EngineersShouldComplete
+     Engineers at '{0}' should have completed the work on the '{1}' by now.
+175. #LOC_GC_ProtoWorkshop_PressToOpenWindow
+     Press to open Workshop Window
+176. #LOC_GC_ProtoWorkshop_Stalled
+     Stalled...
+177. #LOC_GC_ProtoWorkshop_TimeLeft
+     Time left: {0}
+178. #LOC_GC_ProtoWorkshop_WarpToTheEndOfTheWork
+     Warp to the end of the work.
+179. #LOC_GC_RecyclerWindow_Requires
+     Requires: {0}
+180. #LOC_GC_VesselKitWorkshop_AdditionalResources
+     Additional resources required for <b>{0}</b>
+181. #LOC_GC_VesselKitWorkshop_ConstructionOptions
+     Construction options for <b>{0}</b>
+182. #LOC_GC_VesselKitWorkshop_Kit
+     <b>Kit:</b>
+183. #LOC_GC_VesselKitWorkshop_NotEnoughEnergy
+     Not enough energy. The work on {0} was put on hold.
+184. #LOC_GC_VesselKitWorkshop_NotEnoughResource
+     Not enough {0}. The work on {1} was put on hold.
+185. #LOC_GC_VesselKitWorkshop_Part
+     <b>Part:</b>
+186. #LOC_GC_VesselKitWorkshop_PauseConstruction
+     Pause Construction
+187. #LOC_GC_VesselKitWorkshop_Paused
+     <b>Paused</b>
+188. #LOC_GC_VesselKitWorkshop_StartConstruction
+     Start Construction
+189. #LOC_GC_VesselKitWorkshop_StartPauseOrResumeConstruction
+     Start, Pause or Resume construction
+190. #LOC_GC_VesselKitWorkshop_Stop
+     Stop
+191. #LOC_GC_VesselKitWorkshop_StopConstructionAndMoveTheKitBackToThe
+     Stop construction and move the kit back to the Queue
+192. #LOC_GC_VesselKitWorkshop_TimeLeft
+     Time left: {0}
+193. #LOC_GC_VesselKitWorkshop_Workforce
+     <color=silver>Workforce:</color> <b>{0:F1}</b>/{1:F1} SK
+194. #LOC_GC_VesselKitWorkshop_WorkingOn
+     <b>Working on</b>
+195. #LOC_GC_VesselKit_DIYKit
+     DIY Kit: 
+196. #LOC_GC_VesselKit_FinalAssembly
+     Final Assembly
+197. #LOC_GC_VesselKit_NoContainerModule
+     {0} has no DeployableKitContainer-dervied MODULE
+198. #LOC_GC_WorkshopBase_ConstructionQueue
+     Construction Queue
+199. #LOC_GC_WorkshopBase_Deploying
+     Deploying
+200. #LOC_GC_WorkshopBase_DismissCrew
+     Dismiss Crew
+201. #LOC_GC_WorkshopBase_GetCrew
+     Get Crew
+202. #LOC_GC_WorkshopBase_MoveUp
+     Move up
+203. #LOC_GC_WorkshopBase_NoWorkersInTheWorkshop
+     No workers in the workshop.
+204. #LOC_GC_WorkshopBase_PartStatus
+     {0}: {1}
+205. #LOC_GC_WorkshopBase_RemoveFromQueue
+     Remove from Queue
+206. #LOC_GC_WorkshopBase_TheWorkshopCanOnlyOperateWhenTheVesselIs
+     The workshop can only operate when the vessel is landed
+207. #LOC_GC_WorkshopBase_TheWorkshopCanOnlyOperateWhenTheVesselIsIn
+     The workshop can only operate when the vessel is in orbit
+208. #LOC_GC_WorkshopBase_TryToTransferAllCrewFROMThisWorkshopTo
+     Try to transfer all crew FROM this workshop to other <i>non-workshop</i> parts of the vessel.
+209. #LOC_GC_WorkshopBase_TryToTransferRequiredCrewTOThisWorkshop
+     Try to transfer required crew TO this workshop from other <i>non-workshop</i> parts of the vessel.
+210. #LOC_GC_WorkshopBase_Workforce
+     Workforce: {0:F1}/{1:F1} SK
+211. #LOC_GC_WorkshopBase_WorkshopWindow
+     Workshop Window
+212. #LOC_GC_WorkshopManager_ConstructThisKitUsingAllWorkshops
+     Construct this Kit using all workshops
+213. #LOC_GC_WorkshopManager_GoToTrackingStationToDoThis
+     Go to Tracking Station to do this.
+214. #LOC_GC_WorkshopManager_PressToFocusOnMap
+     Press to focus on Map
+215. #LOC_GC_WorkshopManager_WorkshopIsIdle
+     Workshop is idle
+216. #LOC_GC_X_Need
+     Needs: 
